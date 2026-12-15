@@ -12,7 +12,7 @@
 |---|---|
 | Promotion / groupe | Promotion19/groupeB|
 | Date du TD | 15/12/2026|
-| Dépôt Git (URL) | https://... |
+| Dépôt Git (URL) | https://github.com/miharisoarahajarison0710-rgb/HexaShopDUO.git |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
 | Lien vers le dépôt public ou accès donné à l'enseignant | |
